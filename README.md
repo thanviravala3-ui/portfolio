@@ -1,6 +1,6 @@
 # Thanvi Ravala — Portfolio
 
-A compact, responsive GitHub Pages portfolio with a procedurally rendered planetary scene, interactive views, keyboard-accessible project details, and a downloadable resume.
+A compact, responsive GitHub Pages portfolio with an interactive procedurally rendered solar system, a continuous scrollable layout, and keyboard-accessible project details.
 
 ## Run
 Open index.html directly or start `python -m http.server 8000` in the repository root.
